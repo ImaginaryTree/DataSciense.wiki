@@ -14,3 +14,10 @@
 ![gambar 2](https://github.com/ImaginaryTree/DataSciense/blob/main/Courses/Data_Science_Introduction/img/image2.png)
 
 jika muncul tulisan seperti pada gambar diatas maka python telah terinstall.
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Jupyter
+### Installing Jupyter
+
