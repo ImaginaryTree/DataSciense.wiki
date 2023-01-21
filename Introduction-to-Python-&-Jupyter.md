@@ -62,6 +62,4 @@ Untuk memulai JupyterLab, buka command prompt atau terminal dan ketik perintah b
 8. Debugging: Jupyter allows you to debug your code by using the magic command %pdb, which is similar to the python built-in pdb library, you can use the command %pdb on to start the debugging mode and %pdb off to stop the debugging mode.
 
 ## Conclusion
-- Python and Jupyter are powerful tools for a wide range of tasks
-- This presentation provides an introduction on how to get started with both
-- Further resources for learning more about Python and Jupyter
+"Kesimpulannya, Python dan Jupyter adalah alat yang kuat untuk berbagai jenis tugas, dari pengembangan web hingga ilmu data. Presentasi ini memberikan gambaran tentang cara memulai dengan keduanya. Anda dapat menemukan sumber daya lain untuk belajar lebih lanjut tentang Python dan Jupyter. Ingatlah untuk selalu mencoba dan mengeksplorasi fitur baru dan shortcut yang ditawarkan oleh Jupyter untuk meningkatkan efisiensi dan produktivitas kerja Anda."
