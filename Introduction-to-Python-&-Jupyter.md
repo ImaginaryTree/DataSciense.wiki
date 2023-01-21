@@ -7,11 +7,15 @@ Salah satu fitur utama Python adalah keterbacaannya, yang membuatnya mudah dipel
 
 
 ## Applications of Python
-- Web development
-- Data Science
-- Machine Learning
-- Scientific computing
-- Automation
+- **Web development** : Python memiliki beberapa kerangka kerja seperti Django dan Flask yang membuatnya mudah untuk menciptakan aplikasi web. Kerangka kerja ini menyediakan alat untuk menangani permintaan, routing, dan template, di antara hal lain, sehingga lebih mudah untuk membangun dan menjaga aplikasi web.
+
+- **Data Science** : Python memiliki beberapa perpustakaan seperti NumPy, pandas, dan scikit-learn yang biasa digunakan untuk analisis data dan visualisasi. Perpustakaan ini menyediakan alat untuk manipulasi data, analisis statistik, dan pembelajaran mesin, sehingga lebih mudah untuk bekerja dengan dataset besar dan mengekstrak wawasan dari mereka.
+
+- **Machine Learning** : Python memiliki beberapa perpustakaan seperti TensorFlow dan scikit-learn yang biasa digunakan untuk pembelajaran mesin. Perpustakaan ini menyediakan alat untuk membangun, melatih, dan mengevaluasi model pembelajaran mesin, sehingga mudah untuk menerapkan algoritma yang kompleks dan menggunakannya untuk membuat prediksi.
+
+- **Scientific computing** : Python memiliki beberapa perpustakaan seperti NumPy dan SciPy yang biasa digunakan untuk komputasi ilmiah. Perpustakaan ini menyediakan alat untuk komputasi numerik, aljabar linier, optimisasi, dan tugas lain yang biasa digunakan dalam penelitian ilmiah.
+
+- **Automation** : Python dapat digunakan untuk mengotomatisasi tugas seperti web scraping, pemrosesan data, dan lainnya. Python memiliki beberapa perpustakaan yang membuatnya mudah untuk mengotomatisasi tugas yang berulang-ulang, seperti Selenium untuk mengotomatisasi browser web.
 
 ## Setting up Python
 1. Download Python versi 3.8 sesuai dengan bit yang di support oleh processor laptop, antara 32bit atau 64bit. <br>
@@ -23,7 +27,7 @@ Salah satu fitur utama Python adalah keterbacaannya, yang membuatnya mudah dipel
 
 4. lalu klik install now dan tunggu hingga instalasi python selesai
 
-5. untuk melihat apakah python berhasil diinstall atau tidak. buka ```windows Search``` lalu ketik command prompt dan buka, lalu di command prompt ketikan ```python --version``` dan klik enter. 
+5. untuk melihat apakah python berhasil diinstall atau tidak. buka ```windows Search``` lalu ketik command prompt dan buka, lalu di command prompt ketikan <br> ```python --version``` dan klik enter. 
 
     ![gambar 2](https://github.com/ImaginaryTree/DataSciense/blob/main/Courses/Data_Science_Introduction/img/image2.png)
 
@@ -32,7 +36,7 @@ jika muncul tulisan seperti pada gambar diatas maka python berhasil di install.
 
 
 ## Introduction to Jupyter
-Jupyter adalah lingkungan pengembangan interaktif (IDE) berbasis web sumber terbuka yang memungkinkan Anda membuat dan berbagi dokumen yang berisi kode langsung, persamaan, visualisasi, dan teks naratif. Ini sangat berguna untuk Sains data dan Machine Learning, karena memungkinkan Anda membuat dan berbagi penelitian yang dapat direproduksi.
+Jupyter adalah lingkungan pengembangan interaktif (IDE) berbasis web sumber terbuka yang memungkinkan untuk membuat dan berbagi dokumen yang berisi kode langsung, persamaan, visualisasi, dan teks naratif. Ini sangat berguna untuk Sains data dan Machine Learning, karena memungkinkan Anda membuat dan berbagi penelitian yang dapat direproduksi.
 
 ## Setting up Jupyter
 1. Instal Python: JupyterLab memerlukan Python untuk diinstal di komputer Anda. Jika Anda belum memiliki Python yang diinstal, Anda dapat mengunduhnya dari situs web resmi (https://www.python.org/downloads/).
