@@ -1,4 +1,3 @@
-# Introduction to Python and Jupyter
 
 ## What is Python?
 Python adalah bahasa pemrograman tingkat tinggi populer yang banyak digunakan untuk berbagai keperluan seperti pengembangan web, Sains Data, Machine Learning, dan banyak lagi. Python dibuat pada akhir 1980-an oleh Guido van Rossum dan pertama kali dirilis pada 1991.
