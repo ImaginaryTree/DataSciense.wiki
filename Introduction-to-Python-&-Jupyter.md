@@ -1,6 +1,6 @@
 
 ## What is Python?
-Python adalah bahasa pemrograman tingkat tinggi populer yang banyak digunakan untuk berbagai keperluan seperti pengembangan web, Sains Data, Machine Learning, dan banyak lagi. Python dibuat pada akhir 1980-an oleh Guido van Rossum dan pertama kali dirilis pada 1991.
+Python adalah bahasa pemrograman tingkat tinggi yang populer dan banyak digunakan untuk berbagai keperluan seperti pengembangan web, Sains Data, Machine Learning, dan banyak lagi. Python dibuat pada akhir 1980-an oleh Guido van Rossum dan pertama kali dirilis pada 1991.
 
 Salah satu fitur utama Python adalah keterbacaannya, yang membuatnya mudah dipelajari dan dipahami. Selain itu, Python memiliki komunitas besar dan suportif serta beragam pustaka dan kerangka kerja untuk berbagai tugas.
 
