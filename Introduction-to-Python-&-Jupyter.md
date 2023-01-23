@@ -42,7 +42,7 @@ Jupyter adalah lingkungan pengembangan interaktif (IDE) berbasis web sumber terb
 1. Instal Python: JupyterLab memerlukan Python untuk diinstal di komputer Anda. Jika Anda belum memiliki Python yang diinstal, Anda dapat mengunduhnya dari situs web resmi (https://www.python.org/downloads/).
 
 3. Instal JupyterLab: <br>
-Buka command prompt atau terminal dan ketik perintah berikut: ````pip install jupyter-lab````. Ini akan menginstal JupyterLab dan dependensinya.
+Buka command prompt atau terminal dan ketik perintah berikut: ````pip install jupyterlab````. Ini akan menginstal JupyterLab dan dependensinya.
 
 4. Mulai JupyterLab: <br>
 Untuk memulai JupyterLab, buka command prompt atau terminal dan ketik perintah berikut: ````jupyter-lab````. Ini akan membuka jendela browser web dengan JupyterLab yang berjalan.
